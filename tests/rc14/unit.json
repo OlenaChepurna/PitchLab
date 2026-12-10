@@ -1,0 +1,150 @@
+[
+  {
+    "name": "five modules, 11 guides, five correct-answer scores",
+    "status": "PASS"
+  },
+  {
+    "name": "fallback conflict never overwrites newer primary and preserves draft",
+    "status": "PASS"
+  },
+  {
+    "name": "exclusive Web Locks blocks second writer",
+    "status": "PASS"
+  },
+  {
+    "name": "invalid stored objects launch and remain recoverable",
+    "status": "PASS"
+  },
+  {
+    "name": "calculator default, invalid and edge values",
+    "status": "PASS"
+  },
+  {
+    "name": "portfolio export includes default and revised calculations",
+    "status": "PASS"
+  },
+  {
+    "name": "backup roundtrip and invalid backup rejection",
+    "status": "PASS"
+  },
+  {
+    "name": "recovery import replaces corrupt state only after explicit confirmation",
+    "status": "PASS"
+  },
+  {
+    "name": "attribute and text escaping",
+    "status": "PASS"
+  },
+  {
+    "name": "storage event blocks stale writer and preserves local snapshot",
+    "status": "PASS"
+  },
+  {
+    "name": "legacy migration retains drafts and sparse checks",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: recovery copies are pruned and saving survives many fallback sessions",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: corrupt state can be salvaged without a backup and keeps the corrupt original",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: salvage drops prototype keys and invalid fields",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: cancelled restore reports that nothing changed",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: unique conflict copies survive later sessions",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: failed protection never overwrites primary",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: quota pressure never deletes unique existing recovery",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: failed snapshot write blocks otherwise possible primary write",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: stable recovery selection after new key insertion",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: UTF-8 backup limits match file size",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: preserve both drafts in interleaved fallback primary writes",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: unique corrupt and pre-import copies never expire",
+    "status": "PASS"
+  },
+  {
+    "name": "RC8: legitimate update from another writer does not leave a stale copy in an unchanged tab",
+    "status": "PASS"
+  },
+  {
+    "name": "RC8: unchanged tab still snapshots before a foreign overwrite",
+    "status": "PASS"
+  },
+  {
+    "name": "RC8: blocked tab with unsaved edits keeps them; without edits writes nothing",
+    "status": "PASS"
+  },
+  {
+    "name": "RC8: quota failure of primary write keeps state and explains what to do",
+    "status": "PASS"
+  },
+  {
+    "name": "RC9: failed primary write must not mark current data superseded",
+    "status": "PASS"
+  },
+  {
+    "name": "RC9: failure to write superseded metadata must not prevent primary save",
+    "status": "PASS"
+  },
+  {
+    "name": "RC9: ignores historical untrustworthy RC8 metadata",
+    "status": "PASS"
+  },
+  {
+    "name": "RC10: unchanged tab follows 70 consecutive legitimate writes (beyond the 64-entry journal) without stale copies",
+    "status": "PASS"
+  },
+  {
+    "name": "RC10: a transition announced for a failed write does not hide a later foreign overwrite",
+    "status": "PASS"
+  },
+  {
+    "name": "RC11: failed announced target followed by identical foreign write retains original",
+    "status": "PASS"
+  },
+  {
+    "name": "RC11: delayed 80 storage events retain no stale copies",
+    "status": "PASS"
+  },
+  {
+    "name": "RC11: legacy transition journal cannot suppress foreign overwrite",
+    "status": "PASS"
+  },
+  {
+    "name": "RC11: portable backup does not carry commit proof; import remains compatible",
+    "status": "PASS"
+  },
+  {
+    "name": "RC11: altered body cannot reuse former proof",
+    "status": "PASS"
+  }
+]

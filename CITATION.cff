@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Please cite the version of PitchLab used in your teaching or research."
+type: software
+title: "PitchLab – a Ukrainian-language trainer for cybersecurity communication"
+version: "1.0.0"
+date-released: "2026-12-10"
+authors:
+  - family-names: Chepurna
+    given-names: Olena
+    orcid: "https://orcid.org/0000-0002-1432-0799"
+    affiliation: "National University “Odesa Law Academy”"
+abstract: "An offline-first teaching application with five communication modules, practice exercises, formative quizzes, scripted role-play, a bilingual glossary, investment calculations and local portfolio export. Includes Android and Windows launchers."
+keywords:
+  - cybersecurity education
+  - professional communication
+  - role-play
+  - Ukrainian
+  - educational software
+license:
+  - MIT
+  - CC-BY-4.0

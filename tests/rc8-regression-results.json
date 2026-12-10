@@ -1,0 +1,125 @@
+[
+  {
+    "name": "five modules, 11 guides, five correct-answer scores",
+    "status": "PASS"
+  },
+  {
+    "name": "fallback conflict never overwrites newer primary and preserves draft",
+    "status": "PASS"
+  },
+  {
+    "name": "exclusive Web Locks blocks second writer",
+    "status": "PASS"
+  },
+  {
+    "name": "invalid stored objects launch and remain recoverable",
+    "status": "PASS"
+  },
+  {
+    "name": "calculator default, invalid and edge values",
+    "status": "PASS"
+  },
+  {
+    "name": "portfolio export includes default and revised calculations",
+    "status": "PASS"
+  },
+  {
+    "name": "backup roundtrip and invalid backup rejection",
+    "status": "PASS"
+  },
+  {
+    "name": "recovery import replaces corrupt state only after explicit confirmation",
+    "status": "PASS"
+  },
+  {
+    "name": "attribute and text escaping",
+    "status": "PASS"
+  },
+  {
+    "name": "storage event blocks stale writer and preserves local snapshot",
+    "status": "PASS"
+  },
+  {
+    "name": "legacy migration retains drafts and sparse checks",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: recovery copies are pruned and saving survives many fallback sessions",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: corrupt state can be salvaged without a backup and keeps the corrupt original",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: salvage drops prototype keys and invalid fields",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: cancelled restore reports that nothing changed",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: unique conflict copies survive later sessions",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: failed protection never overwrites primary",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: quota pressure never deletes unique existing recovery",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: failed snapshot write blocks otherwise possible primary write",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: stable recovery selection after new key insertion",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: UTF-8 backup limits match file size",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: preserve both drafts in interleaved fallback primary writes",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: unique corrupt and pre-import copies never expire",
+    "status": "PASS"
+  },
+  {
+    "name": "RC8: legitimate update from another writer does not leave a stale copy in an unchanged tab",
+    "status": "PASS"
+  },
+  {
+    "name": "RC8: unchanged tab still snapshots before a foreign overwrite",
+    "status": "PASS"
+  },
+  {
+    "name": "RC8: blocked tab with unsaved edits keeps them; without edits writes nothing",
+    "status": "PASS"
+  },
+  {
+    "name": "RC8: quota failure of primary write keeps state and explains what to do",
+    "status": "PASS"
+  },
+  {
+    "name": "RC9: failed primary write must not mark current data superseded",
+    "status": "FAIL",
+    "error": "AssertionError [ERR_ASSERTION]: only original copy was not protected\n    at /workspace/scratch/df314e47d560/rc8-audit/regression/tests/test.cjs:45:666\n    at async /workspace/scratch/df314e47d560/rc8-audit/regression/tests/test.cjs:45:2"
+  },
+  {
+    "name": "RC9: failure to write superseded metadata must not prevent primary save",
+    "status": "FAIL",
+    "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n'old' !== 'new'\n\n    at /workspace/scratch/df314e47d560/rc8-audit/regression/tests/test.cjs:46:443\n    at async /workspace/scratch/df314e47d560/rc8-audit/regression/tests/test.cjs:46:2"
+  },
+  {
+    "name": "RC9: ignores historical untrustworthy RC8 metadata",
+    "status": "FAIL",
+    "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert([...s.m].some(([k,v])=>k.includes('.recovery.')&&v.includes('ORIG')))\n\n    at /workspace/scratch/df314e47d560/rc8-audit/regression/tests/test.cjs:47:499\n    at async /workspace/scratch/df314e47d560/rc8-audit/regression/tests/test.cjs:47:2"
+  }
+]

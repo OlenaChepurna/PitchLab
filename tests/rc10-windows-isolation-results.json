@@ -1,0 +1,46 @@
+{
+ "browser": "Google Chrome for Testing 158.0.8127.107",
+ "platform": "Linux (механізм профілю Chromium; Windows і Edge не запускались)",
+ "results": [
+  {
+   "name": "I1 оболонка відкриває курс з App\\index.html",
+   "status": "PASS",
+   "detail": "file:///home/claude/work7/iso/LocalAppData/PitchLabF5/App/index.html"
+  },
+  {
+   "name": "I2 ізольований профіль не бачить даних звичайного профілю",
+   "status": "PASS",
+   "detail": "None"
+  },
+  {
+   "name": "I3 запис і Web Locks в ізольованому профілі",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "I4 повторний запуск із тим самим профілем: друге вікно, лише одне має право запису",
+   "status": "PASS",
+   "detail": "код другого процесу 0; вікна 2; стани [[True, False], [False, True]]"
+  },
+  {
+   "name": "I5 дані зберігаються після перезапуску оболонки",
+   "status": "PASS",
+   "detail": ""
+  },
+  {
+   "name": "I6 сторонній локальний HTML у звичайному профілі бачить лише дані звичайного профілю (ізоляцію підтверджено)",
+   "status": "PASS",
+   "detail": "{'seen': '{\"log\":[],\"draft\":{},\"study\":{\"0\":{\"w0\":\"NORMAL_PROFILE\"},\"1\":{},\"2\":{},\"3\":{},\"4\":{}}}', 'keys': ['pitchLab1']}"
+  },
+  {
+   "name": "I6b контроль: у звичайному профілі file:// спільний для всіх локальних файлів (проблема RC7 відтворюється)",
+   "status": "PASS",
+   "detail": "стара схема RC7 вразлива"
+  },
+  {
+   "name": "I7 перезапис стороннім файлом не зачепив ізольований профіль",
+   "status": "PASS",
+   "detail": ""
+  }
+ ]
+}

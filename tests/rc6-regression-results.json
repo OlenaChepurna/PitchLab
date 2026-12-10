@@ -1,0 +1,100 @@
+[
+  {
+    "name": "five modules, 11 guides, five correct-answer scores",
+    "status": "PASS"
+  },
+  {
+    "name": "fallback conflict never overwrites newer primary and preserves draft",
+    "status": "PASS"
+  },
+  {
+    "name": "exclusive Web Locks blocks second writer",
+    "status": "PASS"
+  },
+  {
+    "name": "invalid stored objects launch and remain recoverable",
+    "status": "PASS"
+  },
+  {
+    "name": "calculator default, invalid and edge values",
+    "status": "PASS"
+  },
+  {
+    "name": "portfolio export includes default and revised calculations",
+    "status": "PASS"
+  },
+  {
+    "name": "backup roundtrip and invalid backup rejection",
+    "status": "PASS"
+  },
+  {
+    "name": "recovery import replaces corrupt state only after explicit confirmation",
+    "status": "PASS"
+  },
+  {
+    "name": "attribute and text escaping",
+    "status": "PASS"
+  },
+  {
+    "name": "storage event blocks stale writer and preserves local snapshot",
+    "status": "PASS"
+  },
+  {
+    "name": "legacy migration retains drafts and sparse checks",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: recovery copies are pruned and saving survives many fallback sessions",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: corrupt state can be salvaged without a backup and keeps the corrupt original",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: salvage drops prototype keys and invalid fields",
+    "status": "PASS"
+  },
+  {
+    "name": "RC6: cancelled restore reports that nothing changed",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: unique conflict copies survive later sessions",
+    "status": "FAIL",
+    "error": "AssertionError [ERR_ASSERTION]: unique unsaved copy was deleted\n    at /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:33:243\n    at async /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:33:2"
+  },
+  {
+    "name": "RC7: failed protection never overwrites primary",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: quota pressure never deletes unique existing recovery",
+    "status": "FAIL",
+    "error": "AssertionError [ERR_ASSERTION]: The expression evaluated to a falsy value:\n\n  assert(s.getItem('pitchLab1.rc5.recovery.s-1000000000000-unique')?.includes('UNIQUE'))\n\n    at /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:35:326\n    at async /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:35:2"
+  },
+  {
+    "name": "RC7: failed snapshot write blocks otherwise possible primary write",
+    "status": "FAIL",
+    "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\ntrue !== false\n\n    at /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:36:300\n    at async /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:36:2"
+  },
+  {
+    "name": "RC7: stable recovery selection after new key insertion",
+    "status": "FAIL",
+    "error": "evalmachine.<anonymous>:1\nexportRecoveryKey(selected)\n^\n\nReferenceError: exportRecoveryKey is not defined\n    at evalmachine.<anonymous>:1:1\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at Object.run (/workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:12:57)\n    at /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:37:239\n    at async /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:37:2"
+  },
+  {
+    "name": "RC7: UTF-8 backup limits match file size",
+    "status": "FAIL",
+    "error": "evalmachine.<anonymous>:1\nbyteSize('Ж')\n^\n\nReferenceError: byteSize is not defined\n    at evalmachine.<anonymous>:1:1\n    at Script.runInContext (node:vm:149:12)\n    at Object.runInContext (node:vm:301:6)\n    at Object.run (/workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:12:57)\n    at /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:38:96\n    at async /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:38:2"
+  },
+  {
+    "name": "RC7: preserve both drafts in interleaved fallback primary writes",
+    "status": "PASS"
+  },
+  {
+    "name": "RC7: unique corrupt and pre-import copies never expire",
+    "status": "FAIL",
+    "error": "AssertionError [ERR_ASSERTION]: Expected values to be strictly equal:\n\n10 !== 16\n\n    at /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:40:307\n    at async /workspace/scratch/df314e47d560/rc6-audit/regression/tests/test.cjs:40:2"
+  }
+]
