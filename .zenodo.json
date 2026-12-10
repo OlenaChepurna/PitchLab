@@ -1,0 +1,24 @@
+{
+  "title": "PitchLab: a Ukrainian-language trainer for communication in cybersecurity",
+  "upload_type": "software",
+  "description": "<p>PitchLab is an offline-first educational application in Ukrainian for communication in cybersecurity: explaining risk, presenting research and defending an innovative solution. Five modules with reading, worked example, practice tasks, formative quiz and a scripted dialogue trainer with self-assessment. Answers are stored only on the user's device; portfolio export (TXT) and backup (JSON). Web version, Windows launcher and Android project included.</p>",
+  "creators": [
+    {
+      "name": "Chepurna, Olena",
+      "orcid": "0000-0002-1432-0799",
+      "affiliation": "National University “Odesa Law Academy”"
+    }
+  ],
+  "license": "mit",
+  "language": "ukr",
+  "keywords": [
+    "cybersecurity education",
+    "professional communication",
+    "pitch",
+    "presentation skills",
+    "role-play",
+    "educational software",
+    "Ukrainian"
+  ],
+  "notes": "Source code: MIT License. Educational content (texts, tasks, quizzes, scenarios, videos, graphics): CC BY 4.0, see LICENSE-CONTENT.md."
+}
