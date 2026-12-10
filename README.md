@@ -34,3 +34,16 @@
 ## Як цитувати / How to cite
 
 Див. [CITATION.cff](CITATION.cff).
+
+## Політика підпису коду / Code signing policy
+
+Free code signing provided by [SignPath.io](https://signpath.io), certificate by [SignPath Foundation](https://signpath.org).
+
+- Статус / Status: заявка готується; Windows-версія 1.0.0 поки без підпису, контрольна сума SHA-256 – у релізі. / Application in preparation; the 1.0.0 Windows build is unsigned, its SHA-256 checksum is in the release.
+- Підписуються лише EXE-файли, зібрані з цього репозиторію робочим процесом [build.yml](.github/workflows/build.yml); кожен підпис схвалюється вручну. / Only executables built from this repository by [build.yml](.github/workflows/build.yml) are signed; every signing request is approved manually.
+- Ролі / Team roles: committers, reviewers and approvers – [Olena Chepurna](https://github.com/OlenaChepurna).
+- Повний текст і політика конфіденційності / Full policy and privacy policy: <https://olenachepurna.github.io/code-signing/>
+
+## Конфіденційність / Privacy
+
+This program will not transfer any information to other networked systems unless specifically requested by the user or the person installing or operating it. PitchLab не передає даних в інтернет; відповіді зберігаються лише на пристрої користувача.
